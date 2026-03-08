@@ -1,0 +1,25 @@
+<html>
+<head>
+<title>Docker DevOps Project</title>
+</head>
+
+<body>
+<h1>Docker DevOps Project</h1>
+<p>Frontend Container Running</p>
+
+<button onclick="loadData()">Check Backend</button>
+
+<p id="output"></p>
+
+<script>
+function loadData(){
+ fetch('http://localhost:5000')
+ .then(res=>res.text())
+ .then(data=>{
+  document.getElementById("output").innerHTML=data
+ })
+}
+</script>
+
+</body>
+</html>
